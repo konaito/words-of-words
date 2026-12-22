@@ -33,7 +33,7 @@ Pythonは標準ライブラリだけを使い、依存パッケージはあり�
 
 - `build_graph.py`の出力は、PYTHONHASHSEEDによらず同じになる必要があります。同点の候補をsetの順で選ぶと、実行ごとに結果が変わります（過去にskiesがskyとskiのどちらに戻るかで揺れました）。
 - 機能語の一覧（`FUNCTION_WORDS`）を変えると、すべての数値が変わります。
-- ゲームの見た目は白に近い地#f7f5f1と白いパネルに、種語ごとのパステル8色`COLORS`を使います。角丸と薄い影は使ってよく、グラデーションは使いません。外部のCDN、フォント、画像は読み込みません（マスコットはインラインSVGです）。
+- ゲームの見た目は白に近い地#f7f5f1と白いパネルに、種語ごとのパステル8色`COLORS`を使います。角丸と薄い影は使ってよく、グラデーションは使いません。外部のCDN、フォント、画像は読み込みません（マスコットはインラインSVGです）。例外は`<head>`のアクセス解析のタグ（analytics.fybe.jp）だけです。
 - 画面の文言はすべて`index.html`の`T`（ja、en）に置き、片方の言語だけに書きません。例外は`GLOSS`で、日本語表示のときだけ候補30語に（）で添えます。日本語の文言は、和文と欧文のあいだに半角空白を入れずに書きます。
 - 結果画面には「到達は定義の文字列をたどれたことで、意味が分かったことではない」という一文を残します。
 - ゲームは[konaito.github.io/words-of-words](https://konaito.github.io/words-of-words/)に公開しています。mainへのpushで`.github/workflows/pages.yml`が`game/`をそのまま配信します。`game/index.html`はdoctypeとheadを持つ完全なHTML文書で、og/twitterタグの画像URLは公開先の絶対URLです。カード画像は`tools/render_card.sh`で作り直します。
